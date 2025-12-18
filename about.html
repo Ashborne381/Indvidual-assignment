@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonz.ai | About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- We'll use custom CSS here to manage the complex layout and color scheme -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body style="line-height: 1.6; background-color: var(--color-grey-light);">
+
+    <!-- Header Section --><header style="background-color: var(--color-primary-dark); padding: 1rem 0;">
+        <div class="header__content">
+            <!-- LOGO FIX: Using text and color instead of missing assets/logo.png -->
+            <a href="about.html" style="text-decoration: none;" aria-label="Bonz.ai Home">
+                <img src="assets/logo.png" alt="Bonz.ai Logo" style="height: 30px;">
+            </a>
+
+            <!-- 2. Nav and CTA Group --><div class="header__nav-actions-group">
+                <!-- Navigation Menu (Hidden on small screens, shown via media query) --><nav class="header__nav" style="display: none;">
+                    <ul class="header__nav-list" style="list-style: none;">
+                        <li style="display: inline-block;"><a href="index.html" style="color: var(--color-text-light); text-decoration: none;">Home</a></li>
+                        <li style="display: inline-block;"><a href="booking.html" style="color: var(--color-text-light); text-decoration: none;">Booking</a></li>
+                        <li style="display: inline-block;"><a href="about.html" style="color: var(--color-primary-light); text-decoration: none; font-weight: bold;">About</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Action Button --><a href="booking.html" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); white-space: nowrap;">Book your stay</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION: IMAGE URL FIXED HERE -->
+        <section style="height: 400px; background-image: url('assets/LandingImage.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; position: relative;">
+            <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.5);"></div>
+            <div class="content-container" style="position: relative; z-index: 10; color: var(--color-text-light);">
+                <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 1rem;">About Bonz.ai</h1>
+                <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Pioneering the future of sustainable hospitality through AI generation.</p>
+            </div>
+            <!-- Removed the redundant, hidden <img> tag as the background image is now set via CSS -->
+        </section>
+
+        <!-- 2. OUR STORY SECTION --><section style="padding: 4rem 0; background-color: white;">
+            <div class="content-container" style="max-width: 800px; text-align: center;">
+                <h2 style="font-size: 2rem; color: var(--color-primary-dark); margin-bottom: 2rem; font-weight: 600;">Our Story</h2>
+                
+                <p style="margin-bottom: 1.5rem;">Bonz.ai was born from a simple yet powerful vision: what if hotels could be both luxurious and truly sustainable? What if technology could enhance relaxation rather than harm our planet?</p>
+                
+                <p style="margin-bottom: 1.5rem;">In 2023, we opened our doors as the world’s first fully AI-integrated, carbon-negative hotel. Every aspect of Bonz.ai has been designed to minimize environmental impact while maximizing guest comfort. We use smart monitoring, regenerative power, and deep-learning algorithms to run the entire property efficiently.</p>
+                
+                <p style="margin-bottom: 1.5rem; font-style: italic; color: #555;">We believe that the future of hospitality isn’t about choosing between luxury and responsibility—it’s about seamless coexistence. Our mission is to make your stay not only better but easier, safer, and more convenient. It helps us operate more efficiently, reducing waste and energy consumption while providing personalized service that feels almost magical.</p>
+            </div>
+        </section>
+
+        <!-- 3. AMENITIES GRID SECTION --><section style="padding: 4rem 0; background-color: var(--color-background-soft);">
+            <div class="content-container">
+                <h2 style="font-size: 2rem; color: var(--color-primary-dark); margin-bottom: 1rem; text-align: center; font-weight: 600;">World-Class Amenities</h2>
+                <p style="margin-bottom: 3rem; text-align: center; color: #555;">Every facility at Bonz.ai combines luxury with sustainability and smart technology.</p>
+                
+                <!-- Filter Tabs --><div class="filter-tabs" id="amenity-tabs">
+                    <button class="active" data-filter="all">All</button>
+                    <button data-filter="sustainability">Sustainability</button>
+                    <button data-filter="technology">Technology</button>
+                    <button data-filter="facilities">Facilities</button>
+                </div>
+
+                <!-- Amenities Grid --><div class="amenities-grid grid gap-6" id="amenities-container">
+                    
+                    <!-- Card 1: Solar Powered (Sustainability, Technology, Facilities) -->
+                    <div class="amenity-card" data-categories="sustainability technology facilities">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a6.jpg -->
+                            <img src="assets/a6.jpg" alt="Solar panels on the hotel roof.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">Solar Powered</h3>
+                        <p class="text-sm text-gray-600">State of the art equipment powered by a carbon-negative energy system.</p>
+                    </div>
+
+                    <!-- Card 2: Farm-to-Table Restaurant (Sustainability, Facilities) -->
+                    <div class="amenity-card" data-categories="sustainability facilities">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a2.jpg -->
+                            <img src="assets/a2.jpg" alt="A bright, modern restaurant interior.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">Farm-to-Table Restaurant</h3>
+                        <p class="text-sm text-gray-600">Organic, locally sourced ingredients for zero-mile cuisine and zero waste.</p>
+                    </div>
+
+                    <!-- Card 3: Natural Pool & Spa (Sustainability, Facilities) -->
+                    <div class="amenity-card" data-categories="sustainability facilities">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a3.jpg -->
+                            <img src="assets/a3.jpg" alt="A tranquil natural swimming pool.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">Natural Pool & Spa</h3>
+                        <p class="text-sm text-gray-600">Chemical-free saltwater pool and spa using advanced water recycling.</p>
+                    </div>
+                    
+                    <!-- Card 4: Smart Co-Working Space (Technology, Facilities) -->
+                    <div class="amenity-card" data-categories="technology facilities">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a4.jpg -->
+                            <img src="assets/a4.jpg" alt="A comfortable co-working area with modern desks.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">Smart Co-Working Space</h3>
+                        <p class="text-sm text-gray-600">Ambient lighting, adjustable desks and perfect ambient sound isolation.</p>
+                    </div>
+                    
+                    <!-- Card 5: EV Charging Stations (Sustainability, Technology) -->
+                    <div class="amenity-card" data-categories="sustainability technology">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a5.jpg -->
+                            <img src="assets/a5.jpg"alt="Electric vehicle charging stations.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">EV Charging Stations</h3>
+                        <p class="text-sm text-gray-600">Available free of charge, powered by our renewable energy grid.</p>
+                    </div>
+
+                    <!-- Card 6: High-Speed Connectivity (Technology) -->
+                    <div class="amenity-card" data-categories="technology">
+                        <div class="amenity-card-media">
+                            <!-- Image Placeholder for assets/a1.jpg -->
+                            <img src="assets/a1.jpg" alt="A symbol for high-speed internet.">
+                        </div>
+                        <h3 class="font-bold text-lg mb-1" style="color: var(--color-primary-dark);">High-Speed Connectivity</h3>
+                        <p class="text-sm text-gray-600">Seamless gigabit-level Wi-Fi access powered by a secure smart network infrastructure.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. NEW: READY TO TRANSFORM YOUR STAY? (STATS SECTION) --><section class="stats-section">
+            <div class="content-container">
+                <h2 style="font-size: 2.2rem; font-weight: bold; margin-bottom: 0.5rem;">Ready to Transform Your Stay?</h2>
+                <p style="font-size: 1.1rem; opacity: 0.9;">Real numbers that show our commitment to sustainability</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>0</h3>
+                        <p>Carbon Emissions (Net)</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>95%</h3>
+                        <p>Waste Diverted from Landfills</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50%</h3>
+                        <p>Water Savings</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Renewable Energy</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION (Dark Theme) --><footer style="background-color: var(--color-primary-dark); color: rgba(255, 255, 255, 0.7); padding: 2rem 0; font-size: 0.9rem;">
+    <footer style="background-color: var(--color-primary-dark); color: rgba(255, 255, 255, 0.7); padding: 2rem 0; font-size: 0.9rem;">
+        <div class="footer__content">
+            <div class="footer__brand-info">
+                <a href="index.html" aria-label="Bonz.ai Home">
+                    <img src="assets/logoname.png" alt="Bonz.ai Logo" style="height: 100px; margin: 25 auto 0.5rem;">
+                </a>
+                <p>&copy; 2025 Bonz.ai. A Step to Hospitality, Building a Sustainable Future, One Stay at a Time.</p>
+            </div>
+            
+            <div class="footer__links-group">
+                <div style="min-width: 150px;">
+                    <h3 style="color: var(--color-text-light); margin-bottom: 1rem; font-size: 1rem;">Contact</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="mailto:info@bonz.ai" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">info@bonz.ai</a></li>
+                        <li><a href="tel:+15551234567" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">+1 555 123 4567</a></li>
+                        <li><address style="font-style: normal; margin-bottom: 0.5rem;">123 Eco Blvd, Future City</address></li>
+                    </ul>
+                </div>
+                <div style="min-width: 150px;">
+                    <h3 style="color: var(--color-text-light); margin-bottom: 1rem; font-size: 1rem;">Quick links</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="booking.html" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">Book Your Stay</a></li>
+                        <li><a href="about.html" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">About Us</a></li>
+                        <li><a href="#" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">FAQ</a></li>
+                        <li><a href="#" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('#amenity-tabs button');
+            const container = document.getElementById('amenities-container');
+            const cards = container.querySelectorAll('.amenity-card');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const filter = tab.getAttribute('data-filter');
+
+                    // Update active state of tabs
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    // Filter cards
+                    cards.forEach(card => {
+                        const categories = card.getAttribute('data-categories');
+                        
+                        // Check if 'all' filter is active or if the card's categories include the filter
+                        if (filter === 'all' || categories.includes(filter)) {
+                            // Show card (uses display: flex from CSS)
+                            card.style.display = 'flex';
+                        } else {
+                            // Hide card
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

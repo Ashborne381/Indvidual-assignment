@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonz.ai | Book Your Stay</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body style="line-height: 1.6; background-color: var(--color-grey-light);">
+    <header style="background-color: var(--color-primary-dark); padding: 1rem 0;">
+        <div class="header__content">
+            <a href="booking.html" style="text-decoration: none;" aria-label="Bonz.ai Home">
+                <img src="assets/logo.png" alt="Bonz.ai Logo" style="height: 30px;">
+            </a>
+
+            <div class="header__nav-actions-group">
+                <nav class="header__nav" style="display: none;">
+                    <ul class="header__nav-list" style="list-style: none;">
+                        <li style="display: inline-block;"><a href="index.html" style="color: var(--color-text-light); text-decoration: none;">Home</a></li>
+                        <li style="display: inline-block;"><a href="booking.html" style="color: var(--color-primary-light); text-decoration: none; font-weight: bold;">Booking</a></li>
+                        <li style="display: inline-block;"><a href="about.html" style="color: var(--color-text-light); text-decoration: none;">About</a></li>
+                    </ul>
+                </nav>
+
+                <a href="booking.html" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); white-space: nowrap;">Book your stay</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section style="background-color: var(--color-background-soft); padding: 3rem 0 0; text-align: center;">
+            <div class="content-container">
+                <h1 style="font-size: 2.5rem; color: var(--color-primary-dark); margin-bottom: 0.5rem;">Book Your Stay</h1>
+                <p style="font-size: 1.1rem; color: #555; margin-bottom: 2rem;">Discover sustainable luxury powered by AI technology</p>
+            </div>
+        </section>
+
+        <section style="background-color: var(--color-background-soft); padding-bottom: 4rem;">
+            <div class="content-container">
+                <form class="search-form" action="#" style="max-width: 1000px; margin: 0 auto;">
+                    <div class="search-form-group">
+                        <div style="min-width: 100px;">
+                            <label for="check-in">Check In</label>
+                            <input type="date" id="check-in" name="check-in" value="2025-06-25">
+                        </div>
+                        <div style="min-width: 100px;">
+                            <label for="check-out">Check Out</label>
+                            <input type="date" id="check-out" name="check-out" value="2025-06-28">
+                        </div>
+                        <div style="min-width: 50px;">
+                            <label for="guests">Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="1">1</option>
+                                <option value="2" selected>2</option>
+                                <option value="3">3</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                        <div style="min-width: 100px;">
+                            <label for="room-type">Room Type</label>
+                            <select id="room-type" name="room-type">
+                                <option value="all" selected>All Rooms</option>
+                                <option value="suite">Suite</option>
+                                <option value="deluxe">Deluxe</option>
+                            </select>
+                        </div>
+                        <div style="display: flex; align-items: flex-end;">
+                            <button type="submit" style="width: 100%; height:70%; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: none; cursor: pointer; font-size: 1rem;">Check out</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section style="padding: 4rem 0;" aria-labelledby="rooms-heading">
+            <div class="content-container">
+                <h2 id="rooms-heading" style="font-size: 1.8rem; color: var(--color-primary-dark); margin-bottom: 2rem;">6 Rooms Available</h2>
+                <p style="margin-bottom: 3rem;">Select dates to see availability</p>
+                
+                <div class="rooms-list" style="display: flex; flex-direction: column; gap: 2rem;">
+                    
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room1.jpg" alt="A modern suite with an A-frame roof and stairs leading up." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">4.9</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">EcoSmart Suite</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">Discover sustainable luxury with an emphasis on technology and comfort.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 2 Guests</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; AI Butler</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#9728; Solar</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Smart Home</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$199</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room2.jpg" alt="A minimalist room with a floating fireplace and large glass doors." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">4.7</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">GreenTech Deluxe</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">Features our new passive climate control system and recycled wood paneling.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 2 Guests</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; AI Concierge</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#127793; Recycled</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Voice Control</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$229</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room3.jpg" alt="A studio apartment with a large bed and modern wooden architecture." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">4.5</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">Sustainable Studio</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">A compact, energy-efficient studio with essential AI features.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 1 Guest</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; Basic AI</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#9989; Compost</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Smart Thermostat</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$149</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room4.jpg" alt="A tranquil hotel room with large windows overlooking nature." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">4.8</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">Nature's Haven</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">Designed with maximum natural light and ethically sourced furnishings.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 4 Guests</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; AI Butler</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128167; Low Flow</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Voice Control</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$299</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room5.jpg" alt="A large, luxury suite with a patterned rug and dark furniture." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">5.0</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">AI Presidential Suite</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">The pinnacle of smart luxury, featuring a private dining area and predictive service.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 4 Guests</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; Full AI</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#127793; Zero Carbon</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Smart Everything</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$499</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="room-card">
+                        <div class="room-card__media" style="position: relative;">
+                            <img src="assets/room6.jpg" alt="A bright loft-style room with a view of a water feature." style="border-radius: 12px 0 0 12px;">
+                            <span style="position: absolute; top: 1rem; right: 1rem; background-color: rgba(0, 0, 0, 0.5); color: white; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">4.5</span>
+                        </div>
+                        <div class="room-card__content" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div>
+                                <h3 style="color: var(--color-primary-dark); margin-bottom: 0.25rem; font-size: 1.5rem;">Urban Ecoloft</h3>
+                                <p style="font-size: 0.9rem; color: #777; margin-bottom: 1rem;">Compact, stylish, and highly efficient, perfect for short stays.</p>
+                                
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; color: var(--color-primary-dark); margin-bottom: 1.5rem;">
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128105; 2 Guests</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128695; Basic AI</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#9728; Solar</span>
+                                    <span style="background-color: var(--color-background-soft); padding: 0.3rem 0.6rem; border-radius: 4px;">&#128246; Tablet Control</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 1rem;">
+                                <div style="text-align: left;">
+                                    <span style="font-size: 1.8rem; font-weight: bold; color: var(--color-secondary); display: block;">$179</span>
+                                    <span style="font-size: 0.9rem; color: #777;">/ night</span>
+                                </div>
+                                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; text-decoration: none; font-weight: bold; border-radius: 4px; background-color: var(--color-primary-light); color: var(--color-text-light); border: 2px solid var(--color-primary-light);">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <footer style="background-color: var(--color-primary-dark); color: rgba(255, 255, 255, 0.7); padding: 2rem 0; font-size: 0.9rem;">
+        <div class="footer__content">
+            <div class="footer__brand-info">
+                <a href="index.html" aria-label="Bonz.ai Home">
+                    <img src="assets/logoname.png" alt="Bonz.ai Logo" style="height: 100px; margin: 25 auto 0.5rem;">
+                </a>
+                <p>&copy; 2025 Bonz.ai. A Step to Hospitality, Building a Sustainable Future, One Stay at a Time.</p>
+            </div>
+            
+            <div class="footer__links-group">
+                <div style="min-width: 150px;">
+                    <h3 style="color: var(--color-text-light); margin-bottom: 1rem; font-size: 1rem;">Contact</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="mailto:info@bonz.ai" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">info@bonz.ai</a></li>
+                        <li><a href="tel:+15551234567" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">+1 555 123 4567</a></li>
+                        <li><address style="font-style: normal; margin-bottom: 0.5rem;">123 Eco Blvd, Future City</address></li>
+                    </ul>
+                </div>
+                <div style="min-width: 150px;">
+                    <h3 style="color: var(--color-text-light); margin-bottom: 1rem; font-size: 1rem;">Quick links</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="booking.html" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">Book Your Stay</a></li>
+                        <li><a href="about.html" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">About Us</a></li>
+                        <li><a href="#" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">FAQ</a></li>
+                        <li><a href="#" style="color: inherit; text-decoration: none; display: block; margin-bottom: 0.5rem;">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </body>
+</html>
